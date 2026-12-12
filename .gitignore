@@ -58,13 +58,13 @@ src/distances/ndist_valr/
 
 
 logs/
-manuscript/
+#manuscript/
 readme/
 scripts_other/
 archive/
 
- src/idr_diverge/IDR_LM_train/wandb
- data/annotations
+src/idr_diverge/IDR_LM_train/wandb
+data/annotations
 res/
 
 __pycache__/
